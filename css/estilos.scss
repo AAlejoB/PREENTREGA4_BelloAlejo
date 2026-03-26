@@ -1,0 +1,139 @@
+//importo los colores principales
+@import 'variables';
+
+//ESTILOS PRINCIPALES
+.fondo-de-pantalla {
+    background-color: #f8f9fa; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    color: #383737;
+}
+
+/* DEFINICION DE UNA CLASE BASE */
+.tipo-tarjeta {
+background-color: #ffffff;
+border-radius: 5px; //para redondear los bordes
+padding: 15px;
+}
+
+//ESTILOS PARA LAS TARJETAS DE PERFUMES
+.tarjeta-perfume {
+
+    .h2 { 
+        margin: auto;
+    }
+
+@extend .tipo-tarjeta;
+display: flex; // para colocar la imagen y la información del perfume lado a lado
+align-items: center;
+gap: 20px;
+
+
+// transición para el hover 
+transition: background-color 0.5s ease; // efecto hover para resaltar la tarjeta al pasar el mouse por encima
+
+&:hover {
+    background-color: #fff8e1;
+}
+
+
+// estilos para la imagen del perfume
+.img-perfume {
+    width: 30%;
+    max-width: 100%; 
+    max-height: 250px;
+    //object-fit: contain; // para que la imagen se ajuste sin distorsionarse
+    margin-bottom: 0;
+}
+
+.informacion-perfume { // estilos para la sección de información del perfume
+    width: 70%;
+    text-align: left;  //para alinear el texto a la izquierda dentro de la sección de información del perfume
+
+    .nombre-perfume {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: black;
+    }
+
+    .marca-perfume {
+        font-size: 1rem;
+        color: gray;
+        text-transform: uppercase; //para que se note mas la marca
+        margin-bottom: 40px;
+    }
+
+    .genero-perfume {
+        font-size: 1rem;
+        margin-bottom: 5px;
+        color: #666666;
+    }
+
+    .cantidad-perfume {
+        font-size: 1rem;
+        margin-bottom: 10px;
+        color: #666666;
+    }
+
+    .precio-perfume {
+        font-size: 1.4rem;
+        font-weight: bold; //para resaltar el precio
+        color: #ffcc00;
+        margin-bottom: 0; //para que el precio quede pegado a la marca, sin espacio debajo
+    }
+} //LLAVE DEL .informacion-perfume
+} //LLAVE DEL .tarjeta-perfume
+
+
+//ESTILOS PARA LA SECCION DE "QUIENES SOMOS"
+.nosotros-info {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px; //para separar el texto de los bordes
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+@mixin crear-boton($color-de-fondo, $color-de-texto) {
+    background-color: $color-de-fondo;
+    color: $color-de-texto;
+    margin: 15px;
+    padding: 15px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 6px;
+    font-weight: bold;
+    // transición del botón (Unidad 8 - ease: suave al entrar y al salir)
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+//USO DEL MIXIN
+.boton-primero {
+    @include crear-boton($color-principal-st, $color-secundario-st);
+
+    // hover del botón de navegación
+    &:hover {
+        background-color: $color-secundario-st;
+        color: $color-principal-st;
+    }
+}
+
+
+$colores-redes: (
+"instagram": #E1306C,
+"facebook": #1877F2
+); // Definí un mapa de colores para las redes sociales, asignando a cada red un color específico que se utilizará para los botones correspondientes, lo que permite una fácil gestión y mantenimiento de los estilos relacionados con las redes sociales en el sitio web.
+
+@each $nombre-red, $color-marca in $colores-redes { 
+.boton-#{$nombre-red} {
+@include crear-boton($color-marca, #ffffff);
+} // hover para los botones de redes sociales
+} 
+
+
+
+// PARA EL MAPA DE GOOGLE 
+.mapa-de-google {
+    width: 100%;
+    height: auto;
+    border: 0; //para quitar el borde
+}
