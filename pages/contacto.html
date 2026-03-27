@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contacto | ST Scent & Textures - Comodoro Rivadavia</title>
+    <title>Contacto | ST Scent & Textures - Comodoro Rivadavia</title> <!--Título único para esta página, con nombre del negocio y palabras clave relevantes-->
 
-    <meta name="description" content="Contactate con ST Perfumería. Estamos en San Martín 570, Local 8, Comodoro Rivadavia. Lunes a sábados de 11:00 a 21:00 hs."> // Agregué una meta descripción específica para la página de contacto, proporcionando información relevante sobre la ubicación y el horario de atención de la perfumería, lo que puede ayudar a mejorar el SEO y atraer a visitantes interesados en ponerse en contacto o visitar la tienda física.
+    <meta name="description" content="Contactate con ST Scent & Textures. Estamos en San Martín 570, Local 8, Comodoro Rivadavia. Lunes a sábados de 11:00 a 21:00 hs.">
 
-    <!-- LINK BT -->
+    <!-- LINK BT     -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
     <!-- LINK CSS -->
@@ -20,26 +20,27 @@
 
 
     <header>
-        <h1 class="titulo text-dark bg-warning text-center">ST Scent & Textures</h1>
-        <p class="text-center fs-5">Venís, olés y <span class="mark">elegís</span> el que mejor te queda</p> <!-- Agregué un span con clase "mark" para resaltar la palabra "elegís" y darle un toque visual atractivo, siguiendo las buenas prácticas de diseño web. -->
+        <h1 class="titulo text-dark bg-warning text-center">ST Scent & Textures</h1> <!-- Queda más elegante el nombre en inglés pero cada tanto recuerdo que es una perfumería -->
+        <p class="text-center fs-5">Venís, olés y <span class="mark">elegís</span> el que mejor te queda</p>
     </header>
 
 
-    <!-- navbar -->
+    <!-- NAVBAR -->
     <nav class="navbar navbar-expand-xl navbar-light bg-warning">
         <div class="container-fluid">
             <a class="navbar-brand" href="../index.html">
                 <img src="../img/ST-CIRCULO.png" alt="Logo ST Scent & Textures" width="7%">
             </a>
-            <!--MENú hamburguesa -->
+            <!-- Menú hamburguesa -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
-                <!-- Icono de la hamburguesa -->
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav text-center">
                     <li class="nav-item"><a class="boton-primero" href="../index.html">Inicio</a></li>
                     <li class="nav-item"><a class="boton-primero" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="boton-primero" href="categorias.html">Categorías</a></li>
+                    <li class="nav-item"><a class="boton-primero" href="sobrenosotros.html">Quiénes Somos</a></li>
                     <li class="nav-item"><a class="boton-primero" href="contacto.html">Contacto</a></li>
                 </ul>
             </div>
@@ -54,29 +55,28 @@
             <div class="col-md-6 mb-4">
                 <h2 class="mb-4 text-center">Dejanos tu opinión</h2>
                 <h3 class="mb-4 text-center">Críticas y/o sugerencias</h3>
-
-                <!-- Formulario de contacto -->
                     <div class="text-center bg-warning">
                         <label for="email" class="form-label">Correo electrónico</label>
                         <br>
-                        <input type="email" id="email" class="text-center"> <!-- Agregué un campo de entrada para el correo electrónico, permitiendo a los usuarios proporcionar su dirección de correo para que la perfumería pueda responder a sus críticas o sugerencias, mejorando la comunicación con los clientes. -->
+                        <input type="email" id="email" class="text-center"> <!--Campo para que el cliente deje su correo electrónico, para que podamos responderle o contactarlo si es necesario.-->
                     </div>
                     <div class="mb-2">
                         <br>
                         <label for="mensaje-para-criticas" class="form-label">¿Podés contarnos tu experiencia?</label>
-                        <br> <!-- Agregué un área de texto para que los usuarios puedan compartir sus experiencias, críticas o sugerencias de manera detallada, lo que puede proporcionar información valiosa para la perfumería y mejorar la satisfacción del cliente. -->
+                        <br>
                         <textarea class="form-control" id="mensaje-para-criticas" rows="4"></textarea>
                     </div>
                     <button type="submit" class="btn btn-warning w-100 my-2">Enviar</button>
             </div>
 
-            <!-- MAPS para hacerlo más interactivo -->
+            <!-- Mapa de Google -->
             <div class="col-md-6">
                 <h2 class="bg-light text-center my-4 p-3">Dónde encontrarnos</h2>
                 <div class="bg-warning p-4 border rounded">
                     <p>San Martín 570, Local 8, Comodoro Rivadavia, Chubut, Argentina</p>
                     <p><strong>Lunes a Sábados 11:00 a 21:00 hs.</strong></p>
                     <div class="w-100">
+                        <!-- iFrame para que se vea más profesional, moderno y prolijo -->
                         <iframe
                             class="mapa-de-google"
                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2478.226807595303!2d-67.48480902392377!3d-45.86113913529941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xbde4545110a01eb1%3A0x8864a5b39d8726ac!2sSan%20Mart%C3%ADn%20570%2C%20U9000AIL%20Comodoro%20Rivadavia%2C%20Chubut!5e1!3m2!1ses!2sar!4v1773088956042!5m2!1ses!2sar"
@@ -85,7 +85,7 @@
                             allowfullscreen=""
                             loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade">
-                        </iframe> <!-- Agregué un iframe con un mapa de Google Maps que muestra la ubicación de la perfumería, proporcionando a los visitantes una forma visual e interactiva de encontrar la tienda física, lo que puede mejorar la experiencia del usuario y facilitar la visita a la tienda. -->
+                        </iframe>
                     </div>
                 </div>
             </div>
@@ -93,8 +93,9 @@
         </div>
     </main>
 
-<!-- REDES SOCIALES Y COPYRIGHT -->
-    <footer class="text-center bg-dark text-light"> 
+
+    <!-- REDES SOCIALES y COPY -->
+    <footer class="text-center bg-dark text-light">
         <p>©️ Todos los derechos reservados</p>
         <a href="https://www.instagram.com/st.perfumeria_/">Instagram</a>
         <a href="https://www.facebook.com/profile.php?id=61570483660479">Facebook</a>

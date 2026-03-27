@@ -4,14 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- SEO: título único con nombre del negocio y palabras clave (Unidad 9) -->
     <title>ST Scent & Textures | Perfumería en Comodoro Rivadavia</title>
 
-    <meta name="description" content="Perfumería ST Perfumería en Comodoro Rivadavia, Provincia del Chubut. Fragancias de Lattafa, Afnan, Armaf y Anfar. Envíos a todo el país.">
+    <!-- SEO: meta descripción que resume la página e invita al clic (Unidad 9) -->
+    <meta name="description" content="Perfumería ST Scent & Textures en Comodoro Rivadavia. Fragancias de Lattafa, Afnan, Armaf y Anfar. Envíos a todo el país.">
 
-    <!-- LINK DEL BT -->
+    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-    <!-- LINK DEL CSS -->
+    <!-- Estilos propios -->
     <link rel="stylesheet" href="./css/estilos.css">
 </head>
 
@@ -20,25 +22,29 @@
 
 
     <header class="py-10%">
+        <!-- SEO: un solo h1 por página (Unidad 9) -->
         <h1 class="titulo text-dark bg-warning text-center p-2">ST Scent & Textures</h1>
-        <p class="text-center fs-5">Venís, olés y <span class="mark">elegís</span> el que mejor te queda</p>  <!-- Agregué un span con clase "mark" para resaltar la palabra "elegís" y darle un toque visual atractivo, siguiendo las buenas prácticas de diseño web. -->
+        <p class="text-center fs-5">Venís, olés y <span class="mark">elegís</span> el que mejor te queda</p>
     </header>
 
 
-    <!-- NAVBAR-->
+    <!-- Barra de navegación -->
     <nav class="navbar navbar-expand-xl navbar-light bg-warning">
         <div class="container-fluid">
             <a class="navbar-brand" href="index.html">
+                <!-- SEO: alt descriptivo en imágenes (Unidad 9) -->
                 <img src="./img/ST-CIRCULO.png" alt="Logo ST Scent & Textures" width="7%">
             </a>
-            <!-- Menú hamburguesa -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú"> <!--  Agregué el atributo aria-label para mejorar la accesibilidad del botón de menú hamburguesa, describiendo su función para usuarios de lectores de pantalla. -->
-                <span class="navbar-toggler-icon"></span> <!--  Este span es necesario para mostrar el ícono del menú hamburguesa proporcionado por Bootstrap -->
+            <!-- Botón hamburguesa -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav text-center">
                     <li class="nav-item"><a class="boton-primero" href="index.html">Inicio</a></li>
                     <li class="nav-item"><a class="boton-primero" href="pages/catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="boton-primero" href="pages/categorias.html">Categorías</a></li>
+                    <li class="nav-item"><a class="boton-primero" href="pages/sobrenosotros.html">Quiénes Somos</a></li>
                     <li class="nav-item"><a class="boton-primero" href="pages/contacto.html">Contacto</a></li>
                 </ul>
             </div>
@@ -48,13 +54,15 @@
 
     <main class="container my-5">
 
-        <h2 class="text-center mb-4">Nuestros Perfumes</h2> <!-- Agregué la clase "mb-4" para darle un margen inferior al título y separar visualmente el título de la sección del contenido que sigue, mejorando la legibilidad y el diseño general de la página. -->
+        <!-- SEO: h2 como título de sección real, no "Perfume 1" genérico (Unidad 9) -->
+        <h2 class="text-center mb-4">Nuestros Perfumes</h2>
 
         <div class="row">
 
             <div class="col-md-6 mb-4">
                 <section class="tarjeta-perfume">
-                    <img src="./img/9amDive.avif" class="img-perfume" alt="9 AM Dive, Afnan, Hombre, 100 ml"> <!-- Agregué un atributo alt descriptivo para mejorar la accesibilidad de la imagen, proporcionando una descripción clara del contenido de la imagen para usuarios de lectores de pantalla o en caso de que la imagen no se cargue. -->
+                    <!-- SEO: alt descriptivo (Unidad 9) -->
+                    <img src="./img/9amDive.avif" class="img-perfume" alt="Perfume 9 AM Dive de Afnan, fragancia masculina">
                     <div class="informacion-perfume">
                         <h3 class="nombre-perfume">9 AM DIVE</h3>
                         <p class="marca-perfume">Afnan</p>
@@ -67,7 +75,7 @@
 
             <div class="col-md-6 mb-4">
                 <section class="tarjeta-perfume">
-                    <img src="./img/OdysseyLimoni.avif" class="img-perfume" alt="Odyssey Limoni Fresh, Armaf, Unisex, 100 ml"> <!-- Agregué un atributo alt descriptivo para mejorar la accesibilidad de la imagen, proporcionando una descripción clara del contenido de la imagen para usuarios de lectores de pantalla o en caso de que la imagen no se cargue. -->
+                    <img src="./img/OdysseyLimoni.avif" class="img-perfume" alt="Perfume Odyssey Limoni Fresh de Armaf, fragancia unisex">
                     <div class="informacion-perfume">
                         <h3 class="nombre-perfume">Odyssey Limoni Fresh</h3>
                         <p class="marca-perfume">Armaf</p>
@@ -80,7 +88,7 @@
 
             <div class="col-md-6 mb-4">
                 <section class="tarjeta-perfume">
-                    <img src="./img/FakharRose.avif" class="img-perfume" alt="Fakhar Rose, Lattafa, Femenino, 100 ml"> <!-- Agregué un atributo alt descriptivo para mejorar la accesibilidad de la imagen, proporcionando una descripción clara del contenido de la imagen para usuarios de lectores de pantalla o en caso de que la imagen no se cargue. -->
+                    <img src="./img/FakharRose.avif" class="img-perfume" alt="Perfume Fakhar Rose de Lattafa, fragancia femenina">
                     <div class="informacion-perfume">
                         <h3 class="nombre-perfume">Fakhar Rose</h3>
                         <p class="marca-perfume">Lattafa</p>
@@ -93,7 +101,7 @@
 
             <div class="col-md-6 mb-4">
                 <section class="tarjeta-perfume">
-                    <img src="./img/MayarCherryIntense.avif" class="img-perfume" alt="Mayar Cherry Intense, Lattafa, Femenino, 100 ml"> <!-- Agregué un atributo alt descriptivo para mejorar la accesibilidad de la imagen, proporcionando una descripción clara del contenido de la imagen para usuarios de lectores de pantalla o en caso de que la imagen no se cargue. -->
+                    <img src="./img/MayarCherryIntense.avif" class="img-perfume" alt="Perfume Mayar Cherry Intense de Lattafa, fragancia femenina">
                     <div class="informacion-perfume">
                         <h3 class="nombre-perfume">Mayar Cherry Intense</h3>
                         <p class="marca-perfume">Lattafa</p>
@@ -106,7 +114,7 @@
 
             <div class="col-md-6 mb-4">
                 <section class="tarjeta-perfume">
-                    <img src="./img/AsadBourbon.avif" class="img-perfume" alt="Asad Bourbon, Lattafa, Masculino, 100 ml"> <!-- Agregué un atributo alt descriptivo para mejorar la accesibilidad de la imagen, proporcionando una descripción clara del contenido de la imagen para usuarios de lectores de pantalla o en caso de que la imagen no se cargue. -->
+                    <img src="./img/AsadBourbon.avif" class="img-perfume" alt="Perfume Asad Bourbon de Lattafa, fragancia masculina">
                     <div class="informacion-perfume">
                         <h3 class="nombre-perfume">Asad Bourbon</h3>
                         <p class="marca-perfume">Lattafa</p>
@@ -119,7 +127,7 @@
 
             <div class="col-md-6 mb-4">
                 <section class="tarjeta-perfume">
-                    <img src="./img/PistachioKunafa.avif" class="img-perfume" alt="Pistachio Kunafa, Anfar, Unisex, 100 ml"> <!-- Agregué un atributo alt descriptivo para mejorar la accesibilidad de la imagen, proporcionando una descripción clara del contenido de la imagen para usuarios de lectores de pantalla o en caso de que la imagen no se cargue. -->
+                    <img src="./img/PistachioKunafa.avif" class="img-perfume" alt="Perfume Pistachio Kunafa de Anfar, fragancia unisex">
                     <div class="informacion-perfume">
                         <h3 class="nombre-perfume">Pistachio Kunafa</h3>
                         <p class="marca-perfume">Anfar</p>
@@ -133,17 +141,15 @@
         </div>
 
         <section>
-            <!-- Agregué una sección para la información de "Quiénes somos" y la dirección, proporcionando detalles sobre la ubicación física de la perfumería y la disponibilidad de envíos a todo el país, lo que puede ser útil para los visitantes del sitio web que estén interesados en conocer más sobre la empresa y sus servicios. -->
             <article class="nosotros-info">
                 <h2>¿Quiénes somos?</h2>
-                <p>Estamos ubicados en San Martín 570, Local Nº 8, Comodoro Rivadavia (9000) | Envíos a todo el país (Argentina)</p> 
+                <p>Estamos ubicados en San Martín 570, Local Nº 8, Comodoro Rivadavia (9000) | Envíos a todo el país (Argentina)</p>
             </article>
         </section>
 
     </main>
 
-    
-    <!-- REDES SOCIALES Y COPYRIGHT -->
+
     <footer class="text-center bg-dark text-light">
         <p>©️ Todos los derechos reservados</p>
         <a href="https://www.instagram.com/st.perfumeria_/" class="boton-instagram">Instagram</a>
@@ -151,7 +157,7 @@
     </footer>
 
 
-    <!-- LINK JS -->
+    <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
 </body>
